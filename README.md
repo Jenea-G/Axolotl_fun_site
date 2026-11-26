@@ -8,4 +8,4 @@ Projet réalisé dans le cadre de ma formation : personnalisation de __Bootstrap
 ## 🔗 Liens du projet
 
 - **Site hébergé (GitHub Pages)** :  
-  https://jenea-g.github.io/Oxolotl_fun_site/
+  https://jenea-g.github.io/Axolotl_fun_site/
